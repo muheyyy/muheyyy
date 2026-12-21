@@ -6,5 +6,5 @@
 </p>
 
 <p align="center">
-  <a href="https://muhey.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="links-white.png"><img src="links-black.png" width="510" alt="Visit muhey.dev — download clipify · website · discord"></picture></a>
+  <a href="https://muhey.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="links-white.webp"><img src="links-black.webp" width="510" alt="Visit muhey.dev — download clipify · website · discord"></picture></a>
 </p>
